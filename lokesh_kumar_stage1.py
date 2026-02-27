@@ -1,0 +1,9 @@
+n,m,k=int(input()),int(input()),input()
+if(k=='+'):
+    print("Result:",n+m)
+elif(k=='-'):
+    print("Result:",n-m)
+elif(k=='*'):
+    print("Result:",n*m)
+elif(k=='/'):
+    print("Result:",n/m)    
